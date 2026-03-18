@@ -1,7 +1,7 @@
 {% macro get_tax_rate_columns() %}
 
 {% set columns = [
-    {"name": "_fivetran_synced", "datatype": dbt.type_timestamp()},
+    {"name": "_synced_at", "datatype": dbt.type_timestamp()},
     {"name": "active", "datatype": dbt.type_boolean()},
     {"name": "created_at", "datatype": dbt.type_timestamp()},
     {"name": "description", "datatype": dbt.type_string()},

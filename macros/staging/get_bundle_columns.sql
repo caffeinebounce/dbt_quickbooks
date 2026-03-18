@@ -1,7 +1,7 @@
 {% macro get_bundle_columns() %}
 
 {% set columns = [
-    {"name": "_fivetran_synced", "datatype": dbt.type_timestamp()},
+    {"name": "_synced_at", "datatype": dbt.type_timestamp()},
     {"name": "active", "datatype": "boolean"},
     {"name": "created_at", "datatype": dbt.type_timestamp()},
     {"name": "description", "datatype": dbt.type_string()},

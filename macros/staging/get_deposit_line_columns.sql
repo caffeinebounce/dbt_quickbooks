@@ -1,7 +1,7 @@
 {% macro get_deposit_line_columns() %}
 
 {% set columns = [
-    {"name": "_fivetran_synced", "datatype": dbt.type_timestamp()},
+    {"name": "_synced_at", "datatype": dbt.type_timestamp()},
     {"name": "amount", "datatype": dbt.type_float()},
     {"name": "bill_id", "datatype": dbt.type_string()},
     {"name": "deposit_account_id", "datatype": dbt.type_string()},

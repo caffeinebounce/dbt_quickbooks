@@ -1,7 +1,7 @@
 {% macro get_address_columns() %}
 
 {% set columns = [
-    {"name": "_fivetran_synced", "datatype": dbt.type_timestamp()},
+    {"name": "_synced_at", "datatype": dbt.type_timestamp()},
     {"name": "city", "datatype": dbt.type_string()},
     {"name": "country", "datatype": dbt.type_string()},
     {"name": "country_sub_division_code", "datatype": dbt.type_string()},

@@ -1,7 +1,7 @@
 {% macro get_journal_entry_line_columns() %}
 
 {% set columns = [
-    {"name": "_fivetran_synced", "datatype": dbt.type_timestamp()},
+    {"name": "_synced_at", "datatype": dbt.type_timestamp()},
     {"name": "account_id", "datatype": dbt.type_string()},
     {"name": "amount", "datatype": dbt.type_float()},
     {"name": "billable_status", "datatype": dbt.type_string()},

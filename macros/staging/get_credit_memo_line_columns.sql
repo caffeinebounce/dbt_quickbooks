@@ -1,7 +1,7 @@
 {% macro get_credit_memo_line_columns() %}
 
 {% set columns = [
-    {"name": "_fivetran_synced", "datatype": dbt.type_timestamp()},
+    {"name": "_synced_at", "datatype": dbt.type_timestamp()},
     {"name": "amount", "datatype": dbt.type_float()},
     {"name": "bundle_id", "datatype": dbt.type_string()},
     {"name": "bundle_quantity", "datatype": dbt.type_float()},

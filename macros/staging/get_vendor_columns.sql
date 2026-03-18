@@ -1,7 +1,7 @@
 {% macro get_vendor_columns() %}
 
 {% set columns = [
-    {"name": "_fivetran_synced", "datatype": dbt.type_timestamp()},
+    {"name": "_synced_at", "datatype": dbt.type_timestamp()},
     {"name": "account_number", "datatype": dbt.type_string()},
     {"name": "active", "datatype": "boolean"},
     {"name": "alternate_phone", "datatype": dbt.type_string()},

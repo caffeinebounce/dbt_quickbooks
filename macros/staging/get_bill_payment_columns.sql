@@ -2,7 +2,7 @@
 
 {% set columns = [
     {"name": "_fivetran_deleted", "datatype": "boolean"},
-    {"name": "_fivetran_synced", "datatype": dbt.type_timestamp()},
+    {"name": "_synced_at", "datatype": dbt.type_timestamp()},
     {"name": "check_bank_account_id", "datatype": dbt.type_string()},
     {"name": "check_print_status", "datatype": dbt.type_string()},
     {"name": "created_at", "datatype": dbt.type_timestamp()},

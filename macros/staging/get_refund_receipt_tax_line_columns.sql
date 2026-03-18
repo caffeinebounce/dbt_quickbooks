@@ -1,7 +1,7 @@
 {% macro get_refund_receipt_tax_line_columns() %}
 
 {% set columns = [
-    {"name": "_fivetran_synced", "datatype": dbt.type_timestamp()},
+    {"name": "_synced_at", "datatype": dbt.type_timestamp()},
     {"name": "amount", "datatype": dbt.type_float()},
     {"name": "index", "datatype": dbt.type_int()},
     {"name": "net_amount_taxable", "datatype": dbt.type_float()},
