@@ -39,7 +39,7 @@ final as (
         currency_id,
         exchange_rate,
         cast( {{ dbt.date_trunc('day', 'transaction_date') }} as date) as transaction_date,
-        _fivetran_deleted,
+        _deleted,
         row_number() over (partition by id, updated_at, source_relation order by source_relation, updated_at desc) = 1 as is_most_recent_record,
         source_relation
     from fields
@@ -47,4 +47,4 @@ final as (
 
 select * 
 from final
-where not coalesce(_fivetran_deleted, false)
+where not coalesce(_deleted, false)

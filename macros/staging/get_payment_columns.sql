@@ -1,7 +1,7 @@
 {% macro get_payment_columns() %}
 
 {% set columns = [
-    {"name": "_fivetran_deleted", "datatype": "boolean"},
+    {"name": "_deleted", "datatype": "boolean"},
     {"name": "_synced_at", "datatype": dbt.type_timestamp()},
     {"name": "created_at", "datatype": dbt.type_timestamp()},
     {"name": "credit_card_amount", "datatype": dbt.type_float()},

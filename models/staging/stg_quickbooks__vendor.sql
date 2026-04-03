@@ -47,11 +47,11 @@ final as (
         web_url,
         vendor_1099 as is_vendor_1099,
         source_relation,
-        _fivetran_deleted
+        _deleted
 
     from fields
 )
 
 select * 
 from final
-where not coalesce(_fivetran_deleted, false)
+where not coalesce(_deleted, false)

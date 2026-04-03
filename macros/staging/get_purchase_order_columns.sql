@@ -1,7 +1,7 @@
 {% macro get_purchase_order_columns() %}
 
 {% set columns = [
-    {"name": "_fivetran_deleted", "datatype": "boolean"},
+    {"name": "_deleted", "datatype": "boolean"},
     {"name": "_synced_at", "datatype": dbt.type_timestamp()},
     {"name": "class_id", "datatype": dbt.type_string()},
     {"name": "created_at", "datatype": dbt.type_timestamp()},

@@ -48,11 +48,11 @@ final as (
         inventory_start_date,
         cast(parent_item_id as {{ dbt.type_string() }}) as parent_item_id,
         source_relation,
-        _fivetran_deleted
+        _deleted
 
     from fields
 )
 
 select * 
 from final
-where not coalesce(_fivetran_deleted, false)
+where not coalesce(_deleted, false)

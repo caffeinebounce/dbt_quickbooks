@@ -1,4 +1,4 @@
-id,_fivetran_deleted,_fivetran_synced,adjustment,created_at,currency_id,doc_number,exchange_rate,home_total_amount,private_note,sync_token,tax_code_id,total_amount,total_tax,transaction_date,updated_at
+id,_deleted,_fivetran_synced,adjustment,created_at,currency_id,doc_number,exchange_rate,home_total_amount,private_note,sync_token,tax_code_id,total_amount,total_tax,transaction_date,updated_at
 115,TRUE,2020-11-10 23:32:01,,2020-10-07 17:07:20,USD,,,,,,,,,,2020-11-10 23:09:01
 81,FALSE,2020-08-14 13:47:00,FALSE,2020-08-14 13:39:42,USD,eb6f8247d9ff2a667f0d907637c331d2,,,7878d3a67da27b564f232263903801b2,0,,0,,2020-07-31,2020-08-14 13:39:42
 112,FALSE,2020-10-07 16:17:26,FALSE,2020-10-07 16:15:01,USD,b5848ab26fead0b93a748f0fdfb2e5fa,,,7878d3a67da27b564f232263903801b2,0,,22472.00,2247.20,2020-08-31,2020-10-07 16:15:01

@@ -309,7 +309,7 @@ Unique identifier of the
 Reference to the item 
 {% enddocs %}
 
-{% docs _fivetran_deleted %}
+{% docs _deleted %}
 Boolean created by Fivetran to indicate whether the record has been deleted.
 {% enddocs %}
 

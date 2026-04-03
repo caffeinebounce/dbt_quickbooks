@@ -1,4 +1,4 @@
-_fivetran_deleted,_fivetran_synced,amount,index,invoice_id,net_amount_taxable,override_delta_amount,percent_based,tax_inclusive_amount,tax_percent,tax_rate_id
+_deleted,_fivetran_synced,amount,index,invoice_id,net_amount_taxable,override_delta_amount,percent_based,tax_inclusive_amount,tax_percent,tax_rate_id
 FALSE,2025-06-30 12:00:00,235253.90,1,40113,211728.51,0.01,TRUE,,10.0,5
 FALSE,2025-06-30 12:00:00,150000.00,2,28957,135135.14,0.00,TRUE,,9.5,6
 FALSE,2025-06-30 12:00:00,78000.00,3,21779,70000.00,0.00,FALSE,,11.4,7

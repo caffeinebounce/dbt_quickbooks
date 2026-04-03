@@ -1,4 +1,4 @@
-id,_fivetran_synced,active,created_at,fully_qualified_name,name,parent_department_id,sub_department,sync_token,updated_at,_fivetran_deleted
+id,_fivetran_synced,active,created_at,fully_qualified_name,name,parent_department_id,sub_department,sync_token,updated_at,_deleted
 1,2020-01-15 0:02:28,TRUE,2018-06-13 19:11:32,456d0deba6a86c9585590550c797502d,456d0deba6a86c9585590550c797502d,,FALSE,0,2018-06-13 19:11:32,FALSE
 2,2020-01-15 0:02:28,TRUE,2018-06-13 19:29:00,11cfee0d6391dcf2ef4d4242204230ec,11cfee0d6391dcf2ef4d4242204230ec,,FALSE,0,2018-06-13 19:29:00,FALSE
 3,2020-01-15 0:02:28,TRUE,2018-06-13 19:29:30,7cb15e416d62919b1b40298324fbe30b,7cb15e416d62919b1b40298324fbe30b,,FALSE,0,2018-06-13 19:29:30,FALSE
