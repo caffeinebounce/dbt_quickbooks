@@ -1,4 +1,4 @@
-id,amount,bank_account_id,credit_card_account_id,created_at,updated_at,currency_id,transaction_date,exchange_rate,_fivetran_deleted,_fivetran_synced
+id,amount,bank_account_id,credit_card_account_id,created_at,updated_at,currency_id,transaction_date,exchange_rate,_deleted,_fivetran_synced
 1111,5,5,7,2022-07-21 09:57:41,2022-07-21 09:57:41,USD,2022-07-21,,FALSE,2020-04-07 2:01:57
 2222,10.02,5,7,2020-05-24 19:39:23,2020-05-24 19:39:23,USD,2020-05-19,,FALSE,2020-04-07 2:01:57
 3333,13.52,5,7,2022-09-06 12:12:07,2022-09-06 12:12:07,USD,2022-09-04,,FALSE,2020-04-07 2:01:57

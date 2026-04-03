@@ -43,11 +43,11 @@ final as (
         fully_qualified_name,
         updated_at,
         source_relation,
-        _fivetran_deleted
+        _deleted
 
     from fields
 )
 
 select * 
 from final
-where not coalesce(_fivetran_deleted, false)
+where not coalesce(_deleted, false)

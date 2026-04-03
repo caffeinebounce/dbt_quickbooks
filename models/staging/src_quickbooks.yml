@@ -48,8 +48,8 @@ sources:
             description: Specifies the balance amount for the current Account sub accounts.
           - name: updated_at
             description: Timestamp of the date which the account was last updated.
-          - name: _fivetran_deleted
-            description: "{{ doc('_fivetran_deleted') }}" 
+          - name: _deleted
+            description: "{{ doc('_deleted') }}" 
 
       - name: address
         identifier: "{{ var('quickbooks_address_identifier', 'address') }}"
@@ -171,8 +171,8 @@ sources:
             description: Timestamp of the date which the bill payment was created.
           - name: updated_at
             description: Timestamp of the date which the bill payment was last updated.
-          - name: _fivetran_deleted
-            description: "{{ doc('_fivetran_deleted') }}" 
+          - name: _deleted
+            description: "{{ doc('_deleted') }}" 
 
       - name: bill
         identifier: "{{ var('quickbooks_bill_identifier', 'bill') }}"
@@ -208,8 +208,8 @@ sources:
             description: Timestamp of the date which the bill was created.
           - name: updated_at
             description: Timestamp of the date which the bill was last updated. 
-          - name: _fivetran_deleted
-            description: "{{ doc('_fivetran_deleted') }}" 
+          - name: _deleted
+            description: "{{ doc('_deleted') }}" 
 
       - name: bundle_item
         identifier: "{{ var('quickbooks_bundle_item_identifier', 'bundle_item') }}"
@@ -240,8 +240,8 @@ sources:
             description: Full name given to the bundle.
           - name: updated_at
             description: Timestamp of the date when the bundle was last updated.
-          - name: _fivetran_deleted
-            description: "{{ doc('_fivetran_deleted') }}"
+          - name: _deleted
+            description: "{{ doc('_deleted') }}"
 
       - name: credit_card_payment_txn
         identifier: "{{ var('quickbooks_credit_card_payment_txn_identifier', 'credit_card_payment_txn') }}"
@@ -267,7 +267,7 @@ sources:
             description: Day the credit card payment transaction took place.
           - name: exchange_rate
             description: "{{ doc('exchange_rate') }}" 
-          - name: _fivetran_deleted
+          - name: _deleted
             description: Boolean indicating if the credit card payment was deleted.
 
       - name: credit_memo_line
@@ -329,8 +329,8 @@ sources:
             description: Timestamp of the date which the credit memo was created.
           - name: updated_at
             description: Timestamp of the date which the credit memo was last updated.
-          - name: _fivetran_deleted
-            description: "{{ doc('_fivetran_deleted') }}"
+          - name: _deleted
+            description: "{{ doc('_deleted') }}"
 
       - name: customer
         identifier: "{{ var('quickbooks_customer_identifier', 'customer') }}"
@@ -358,8 +358,8 @@ sources:
             description: The website url associated with the customer.
           - name: taxable
             description: Boolean indicating whether the customer is taxable.
-          - name: _fivetran_deleted
-            description: "{{ doc('_fivetran_deleted') }}"
+          - name: _deleted
+            description: "{{ doc('_deleted') }}"
 
       - name: department
         identifier: "{{ var('quickbooks_department_identifier', 'department') }}"
@@ -383,8 +383,8 @@ sources:
             description: Boolean indicating whether the department is a sub department.
           - name: parent_department_id
             description: "Reference to the {{ doc('id') }} parent department if sub_department = true."
-          - name: _fivetran_deleted
-            description: "{{ doc('_fivetran_deleted') }}"
+          - name: _deleted
+            description: "{{ doc('_deleted') }}"
 
       - name: deposit_line
         identifier: "{{ var('quickbooks_deposit_line_identifier', 'deposit_line') }}"
@@ -433,8 +433,8 @@ sources:
             description: Indicates the total amount of the transaction in the home currency. This includes the total of all the charges, allowances, and taxes.
           - name: updated_at
             description: Timestamp of the date which the deposit was last updated.          
-          - name: _fivetran_deleted
-            description: "{{ doc('_fivetran_deleted') }}" 
+          - name: _deleted
+            description: "{{ doc('_deleted') }}" 
 
       - name: estimate
         identifier: "{{ var('quickbooks_estimate_identifier', 'estimate') }}"
@@ -464,8 +464,8 @@ sources:
             description: Current status of the estimate.
           - name: exchange_rate
             description: "{{ doc('exchange_rate') }}" 
-          - name: _fivetran_deleted
-            description: "{{ doc('_fivetran_deleted') }}" 
+          - name: _deleted
+            description: "{{ doc('_deleted') }}" 
 
       - name: estimate_line
         identifier: "{{ var('quickbooks_estimate_line_identifier', 'estimate_line') }}"
@@ -627,8 +627,8 @@ sources:
             description: Timestamp of the date which the invoice was created.
           - name: updated_at
             description: Timestamp of the date which the invoice was last updated.
-          - name: _fivetran_deleted
-            description: "{{ doc('_fivetran_deleted') }}" 
+          - name: _deleted
+            description: "{{ doc('_deleted') }}" 
 
       - name: invoice_tax_line
         identifier: "{{ var('quickbooks_invoice_tax_line_identifier', 'invoice_tax_line') }}"
@@ -654,8 +654,8 @@ sources:
             description: "{{ doc('tax_inclusive_amount') }}"
           - name: index
             description: "{{ doc('tax_index') }} invoice."
-          - name: _fivetran_deleted
-            description: "{{ doc('_fivetran_deleted') }}"
+          - name: _deleted
+            description: "{{ doc('_deleted') }}"
 
       - name: item
         identifier: "{{ var('quickbooks_item_identifier', 'item') }}"
@@ -687,8 +687,8 @@ sources:
             description: Classification that specifies the use of this item.
           - name: unit_price
             description: The monetary value of the service or product, as expressed in the home currency.
-          - name: _fivetran_deleted
-            description: "{{ doc('_fivetran_deleted') }}"
+          - name: _deleted
+            description: "{{ doc('_deleted') }}"
 
       - name: journal_entry_line
         identifier: "{{ var('quickbooks_journal_entry_line_identifier', 'journal_entry_line') }}"
@@ -745,8 +745,8 @@ sources:
             description: Date of the day when the journal entry was transacted.
           - name: updated_at
             description: Timestamp of the date which the journal entry was last updated.
-          - name: _fivetran_deleted
-            description: "{{ doc('_fivetran_deleted') }}" 
+          - name: _deleted
+            description: "{{ doc('_deleted') }}" 
 
       - name: journal_entry_tax_line
         identifier: "{{ var('quickbooks_journal_entry_tax_line_identifier', 'journal_entry_tax_line') }}"
@@ -772,8 +772,8 @@ sources:
             description: "{{ doc('tax_inclusive_amount') }}"
           - name: index
             description: "{{ doc('tax_index') }} journal entry."
-          - name: _fivetran_deleted
-            description: "{{ doc('_fivetran_deleted') }}"
+          - name: _deleted
+            description: "{{ doc('_deleted') }}"
 
       - name: payment_line
         identifier: "{{ var('quickbooks_payment_line_identifier', 'payment_line') }}"
@@ -824,8 +824,8 @@ sources:
             description: Timestamp of the date which the payment was created.
           - name: updated_at
             description: Timestamp of the date which the payment was last updated.
-          - name: _fivetran_deleted
-            description: "{{ doc('_fivetran_deleted') }}" 
+          - name: _deleted
+            description: "{{ doc('_deleted') }}" 
 
       - name: purchase_line
         identifier: "{{ var('quickbooks_purchase_line_identifier', 'purchase_line') }}"
@@ -886,8 +886,8 @@ sources:
             description: Timestamp of the date which the purchase was last updated.
           - name: vendor_id
             description: Reference to the vendor for the purchase.
-          - name: _fivetran_deleted
-            description: "{{ doc('_fivetran_deleted') }}" 
+          - name: _deleted
+            description: "{{ doc('_deleted') }}" 
 
       - name: purchase_tax_line
         identifier: "{{ var('quickbooks_purchase_tax_line_identifier', 'purchase_tax_line') }}"
@@ -913,8 +913,8 @@ sources:
             description: "{{ doc('tax_inclusive_amount') }}"
           - name: index
             description: "{{ doc('tax_index') }} purchase."
-          - name: _fivetran_deleted
-            description: "{{ doc('_fivetran_deleted') }}"
+          - name: _deleted
+            description: "{{ doc('_deleted') }}"
 
       - name: purchase_order_line
         identifier: "{{ var('quickbooks_purchase_order_line_identifier', 'purchase_order_line') }}"
@@ -1000,8 +1000,8 @@ sources:
             description: Purchase order status. Valid values are "Open" and "Closed".
           - name: vendor_id
             description: Reference to the vendor for the purchase order.
-          - name: _fivetran_deleted
-            description: "{{ doc('_fivetran_deleted') }}" 
+          - name: _deleted
+            description: "{{ doc('_deleted') }}" 
 
       - name: refund_receipt_line
         identifier: "{{ var('quickbooks_refund_receipt_line_identifier', 'refund_receipt_line') }}"
@@ -1066,8 +1066,8 @@ sources:
             description: Date of the day in which the refund occurred.
           - name: updated_at
             description: Timestamp of the date which the refund receipt was last updated.
-          - name: _fivetran_deleted
-            description: "{{ doc('_fivetran_deleted') }}" 
+          - name: _deleted
+            description: "{{ doc('_deleted') }}" 
 
       - name: refund_receipt_tax_line
         identifier: "{{ var('quickbooks_refund_receipt_tax_line_identifier', 'refund_receipt_tax_line') }}"
@@ -1093,8 +1093,8 @@ sources:
             description: "{{ doc('tax_inclusive_amount') }}"
           - name: index
             description: "{{ doc('tax_index') }} refund receipt."
-          - name: _fivetran_deleted
-            description: "{{ doc('_fivetran_deleted') }}"
+          - name: _deleted
+            description: "{{ doc('_deleted') }}"
 
       - name: sales_receipt_line
         identifier: "{{ var('quickbooks_sales_receipt_line_identifier', 'sales_receipt_line') }}"
@@ -1159,8 +1159,8 @@ sources:
             description: Date of the day which the sale occurred.
           - name: updated_at
             description: Timestamp of the date which the sales receipt was last updated.
-          - name: _fivetran_deleted
-            description: "{{ doc('_fivetran_deleted') }}" 
+          - name: _deleted
+            description: "{{ doc('_deleted') }}" 
 
       - name: sales_receipt_tax_line
         identifier: "{{ var('quickbooks_sales_receipt_tax_line_identifier', 'sales_receipt_tax_line') }}"
@@ -1186,8 +1186,8 @@ sources:
             description: "{{ doc('tax_inclusive_amount') }}"
           - name: index
             description: "{{ doc('tax_index') }} sales receipt."
-          - name: _fivetran_deleted
-            description: "{{ doc('_fivetran_deleted') }}"
+          - name: _deleted
+            description: "{{ doc('_deleted') }}"
 
       - name: tax_agency
         identifier: "{{ var('quickbooks_tax_agency_identifier', 'tax_agency') }}"
@@ -1263,8 +1263,8 @@ sources:
             description: "{{ doc('currency_id') }} in which all amounts on the associated transaction are expressed."
           - name: exchange_rate
             description: "{{ doc('exchange_rate') }}" 
-          - name: _fivetran_deleted
-            description: "{{ doc('_fivetran_deleted') }}" 
+          - name: _deleted
+            description: "{{ doc('_deleted') }}" 
 
       - name: vendor_credit_line
         identifier: "{{ var('quickbooks_vendor_credit_line_identifier', 'vendor_credit_line') }}"
@@ -1335,8 +1335,8 @@ sources:
             description: Timestamp of the date which the vendor credit was last updated.
           - name: vendor_id
             description: Reference to the vendor for this transaction.
-          - name: _fivetran_deleted
-            description: "{{ doc('_fivetran_deleted') }}" 
+          - name: _deleted
+            description: "{{ doc('_deleted') }}" 
 
       - name: vendor
         identifier: "{{ var('quickbooks_vendor_identifier', 'vendor') }}"
@@ -1364,5 +1364,5 @@ sources:
             description: Website url associated with the vendor.
           - name: vendor_1099
             description: Boolean indicating whether this vendor is an independent contractor; someone who is given a 1099-MISC form at the end of the year.
-          - name: _fivetran_deleted
-            description: "{{ doc('_fivetran_deleted') }}"
+          - name: _deleted
+            description: "{{ doc('_deleted') }}"

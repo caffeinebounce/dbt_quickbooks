@@ -47,11 +47,11 @@ final as (
         website,
         taxable,
         source_relation,
-        _fivetran_deleted
+        _deleted
 
     from fields
 )
 
 select * 
 from final
-where not coalesce(_fivetran_deleted, false)
+where not coalesce(_deleted, false)

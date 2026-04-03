@@ -47,11 +47,11 @@ final as (
         currency_id,
         exchange_rate,
         updated_at,
-        _fivetran_deleted,
+        _deleted,
         source_relation
     from fields
 )
 
 select * 
 from final
-where not coalesce(_fivetran_deleted, false)
+where not coalesce(_deleted, false)

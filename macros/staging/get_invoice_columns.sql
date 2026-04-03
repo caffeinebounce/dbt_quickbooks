@@ -1,7 +1,7 @@
 {% macro get_invoice_columns() %}
 
 {% set columns = [
-    {"name": "_fivetran_deleted", "datatype": "boolean"},
+    {"name": "_deleted", "datatype": "boolean"},
     {"name": "_synced_at", "datatype": dbt.type_timestamp()},
     {"name": "allow_ipnpayment", "datatype": "boolean"},
     {"name": "allow_online_achpayment", "datatype": "boolean"},

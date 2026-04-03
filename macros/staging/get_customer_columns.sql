@@ -41,7 +41,7 @@
     {"name": "title", "datatype": dbt.type_string()},
     {"name": "updated_at", "datatype": dbt.type_timestamp()},
     {"name": "website", "datatype": dbt.type_string()},
-    {"name": "_fivetran_deleted", "datatype": "boolean"}
+    {"name": "_deleted", "datatype": "boolean"}
 ] %}
 
 {{ return(columns) }}

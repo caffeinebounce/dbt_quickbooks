@@ -29,7 +29,7 @@
     {"name": "updated_at", "datatype": dbt.type_timestamp()},
     {"name": "vendor_1099", "datatype": "boolean"},
     {"name": "web_url", "datatype": dbt.type_string()},
-    {"name": "_fivetran_deleted", "datatype": "boolean"}
+    {"name": "_deleted", "datatype": "boolean"}
 ] %}
 
 {{ return(columns) }}

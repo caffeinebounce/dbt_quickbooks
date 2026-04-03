@@ -1,7 +1,7 @@
 {% macro get_journal_entry_columns() %}
 
 {% set columns = [
-    {"name": "_fivetran_deleted", "datatype": "boolean"},
+    {"name": "_deleted", "datatype": "boolean"},
     {"name": "_synced_at", "datatype": dbt.type_timestamp()},
     {"name": "adjustment", "datatype": "boolean"},
     {"name": "created_at", "datatype": dbt.type_timestamp()},
